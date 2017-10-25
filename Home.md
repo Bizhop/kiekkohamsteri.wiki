@@ -1,6 +1,4 @@
-Welcome to the kiekkohamsteri wiki!
-
-Määrityksien listaus:
+Mobiili-appi- määrityksien listaus:
 - google login nappula
 - backend status "valo" (vihreä/punainen)
 - kiekkojen listaus
