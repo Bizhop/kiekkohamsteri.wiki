@@ -10,11 +10,11 @@ Mobiili-appi- määrityksien listaus:
 	* väri
 	* lentoarvot (4kpl lukuja)
 	* paino (g)
-	* kunto (4-10)
+	* [kunto](https://github.com/Bizhop/kiekkohamsteri/wiki/Dropdown-arvot)
 	* hohto (on/ei)
 	* erikoinen (on/ei)
 	* värjätty (on/ei)
-	* tussit (luku)
+	* [tussit](https://github.com/Bizhop/kiekkohamsteri/wiki/Dropdown-arvot)
 	* myynnissä (on/ei)
 	* hinta (luku)
 	* muuta (kuvaus)
